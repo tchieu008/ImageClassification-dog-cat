@@ -9,7 +9,7 @@ def create_model(num_classes=2):
         weights=models.ResNet18_Weights.IMAGENET1K_V1
     )
 
-    # freeze layers
+    # freeze para-index
     num_layers = 50
     for index, param in enumerate(model.parameters()):
         if index < num_layers:

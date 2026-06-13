@@ -1,5 +1,7 @@
 import torch
 import time
+import os
+import json
 
 def train_epoch(model, optimizer, criterion, train_dataloader, device, epoch=0, log_interval=5):
   model.train()
@@ -96,4 +98,5 @@ def train(model, model_name, num_epochs, save_model, optimizer, criterion, devic
       'valid_loss': eval_losses,
       'time': times
   }
+
   return model, metrics
